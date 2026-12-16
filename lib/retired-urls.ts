@@ -7,6 +7,7 @@ export const RETIRED_REDIRECTS: Record<string, string> = {
   '/posts/wordpress-vs-next-creation-site': '/services/creation-site-web',
   '/wordpress-vs-next-creation-site': '/services/creation-site-web',
   '/posts/bdx-io-2025-conference-tech-bordeaux': '/blog',
+  '/posts/strategie-contenu-sites-b2b': '/services/creation-contenu-ia',
   '/about': '/a-propos',
   '/contact': '/contact',
   '/tags': '/blog',
@@ -19,6 +20,5 @@ export const RETIRED_GONE = [
   '/posts/calendrier-evenements-bordeaux-2025',
   '/posts/tendances-web-design-2025',
   '/posts/optimiser-site-wordpress-vitesse',
-  '/posts/strategie-contenu-sites-b2b',
   '/posts/roi-cache-site-web-2025',
 ];
